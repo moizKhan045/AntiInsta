@@ -1,0 +1,14 @@
+<resources>
+    <!-- Soft Pastel Palette -->
+    <color name="pastel_cream_bg">#FAF8F5</color>
+    <color name="pastel_card_bg">#FFFFFF</color>
+    <color name="pastel_mint_soft">#E2F1E8</color>
+    <color name="pastel_sage_primary">#6B9E83</color>
+    <color name="pastel_sage_dark">#4A755E</color>
+    <color name="pastel_peach_soft">#FCECE4</color>
+    <color name="pastel_peach_text">#B86B4B</color>
+    <color name="pastel_lavender_soft">#EFEBF7</color>
+    <color name="text_charcoal">#2D3436</color>
+    <color name="text_muted">#7A8285</color>
+    <color name="border_subtle">#E8ECEA</color>
+</resources>

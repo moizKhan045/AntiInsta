@@ -1,0 +1,16 @@
+<resources>
+    <style name="Theme.AntiInsta" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/pastel_sage_primary</item>
+        <item name="colorPrimaryVariant">@color/pastel_sage_dark</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="android:windowBackground">@color/pastel_cream_bg</item>
+        <item name="android:statusBarColor">@color/pastel_cream_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="Theme.AntiInsta.Blocked" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="android:windowBackground">@color/pastel_mint_soft</item>
+        <item name="android:statusBarColor">@color/pastel_mint_soft</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

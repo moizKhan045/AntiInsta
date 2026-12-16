@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Anti Insta</string>
+    <string name="accessibility_service_description">Monitors selected apps and displays the Locked screen outside your scheduled active windows.</string>
+</resources>
